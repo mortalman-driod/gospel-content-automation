@@ -412,6 +412,20 @@
         "green_sprout",
         "royal_crown"
       ]
+    },
+    {
+      "issue": 86,
+      "date": "2026-11-30",
+      "video_id": null,
+      "theme": "The Secret Place",
+      "scripture": "Isaiah 40:31",
+      "template": "bold_statement",
+      "background": [
+        "terracotta_amber_wave",
+        "mountain_summit",
+        "royal_crown",
+        "study_desk"
+      ]
     }
   ],
   "used_scriptures": [
@@ -433,7 +447,8 @@
     "John 3:16",
     "Philippians 4:6-7",
     "Romans 8:28",
-    "Proverbs 3:5-6"
+    "Proverbs 3:5-6",
+    "Isaiah 40:31"
   ],
   "used_templates": [
     "asymmetric_split",
@@ -457,7 +472,8 @@
     "bold_statement",
     "contrast_split",
     "quiet_light",
-    "asymmetric_split"
+    "asymmetric_split",
+    "bold_statement"
   ],
   "used_backgrounds": [
     "deep_cobalt_wave",
