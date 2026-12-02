@@ -426,6 +426,20 @@
         "royal_crown",
         "study_desk"
       ]
+    },
+    {
+      "issue": 87,
+      "date": "2026-12-02",
+      "video_id": null,
+      "theme": "The Secret Place",
+      "scripture": "1 Corinthians 15:57",
+      "template": "heritage_serif",
+      "background": [
+        "study_desk",
+        "mountain_summit",
+        "royal_crown",
+        "deep_cobalt_wave"
+      ]
     }
   ],
   "used_scriptures": [
@@ -448,7 +462,8 @@
     "Philippians 4:6-7",
     "Romans 8:28",
     "Proverbs 3:5-6",
-    "Isaiah 40:31"
+    "Isaiah 40:31",
+    "1 Corinthians 15:57"
   ],
   "used_templates": [
     "asymmetric_split",
@@ -473,7 +488,8 @@
     "contrast_split",
     "quiet_light",
     "asymmetric_split",
-    "bold_statement"
+    "bold_statement",
+    "heritage_serif"
   ],
   "used_backgrounds": [
     "deep_cobalt_wave",
