@@ -440,6 +440,20 @@
         "royal_crown",
         "deep_cobalt_wave"
       ]
+    },
+    {
+      "issue": 88,
+      "date": "2026-12-03",
+      "video_id": null,
+      "theme": "The Secret Place",
+      "scripture": "John 1:5",
+      "template": "quiet_light",
+      "background": [
+        "terracotta_amber_wave",
+        "royal_crown",
+        "deep_cobalt_wave",
+        "crimson_cream_wave"
+      ]
     }
   ],
   "used_scriptures": [
@@ -463,7 +477,8 @@
     "Romans 8:28",
     "Proverbs 3:5-6",
     "Isaiah 40:31",
-    "1 Corinthians 15:57"
+    "1 Corinthians 15:57",
+    "John 1:5"
   ],
   "used_templates": [
     "asymmetric_split",
@@ -489,7 +504,8 @@
     "quiet_light",
     "asymmetric_split",
     "bold_statement",
-    "heritage_serif"
+    "heritage_serif",
+    "quiet_light"
   ],
   "used_backgrounds": [
     "deep_cobalt_wave",
