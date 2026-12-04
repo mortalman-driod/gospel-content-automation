@@ -66,7 +66,8 @@
     "Unwavering Belief",
     "The Substance Of Belief",
     "Divine Generosity In Leadership",
-    "Unshakable Leadership Peace"
+    "Unshakable Leadership Peace",
+    "Monthly Global Prayer Watch"
   ],
   "updated_at": "2026-11-06T15:00:00Z",
   "history": [
@@ -454,6 +455,20 @@
         "deep_cobalt_wave",
         "crimson_cream_wave"
       ]
+    },
+    {
+      "issue": 89,
+      "date": "2026-12-04",
+      "video_id": null,
+      "theme": "Monthly Global Prayer Watch",
+      "scripture": "Psalm 100:4",
+      "template": "asymmetric_split",
+      "background": [
+        "terracotta_amber_wave",
+        "study_desk",
+        "emerald_white_wave",
+        "mountain_summit"
+      ]
     }
   ],
   "used_scriptures": [
@@ -478,7 +493,8 @@
     "Proverbs 3:5-6",
     "Isaiah 40:31",
     "1 Corinthians 15:57",
-    "John 1:5"
+    "John 1:5",
+    "Psalm 100:4"
   ],
   "used_templates": [
     "asymmetric_split",
@@ -505,7 +521,8 @@
     "asymmetric_split",
     "bold_statement",
     "heritage_serif",
-    "quiet_light"
+    "quiet_light",
+    "asymmetric_split"
   ],
   "used_backgrounds": [
     "deep_cobalt_wave",
